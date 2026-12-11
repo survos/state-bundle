@@ -275,8 +275,8 @@ symfony open:local --path=/d3
 
 
 
-../survos/bin/lb.sh workflow-helper
-# composer req survos/state-bundle
+composer req survos/state-bundle
+~/sites/mono/link .
 bin/console make:controller d3 -i
 cat > templates/d3  .html.twig <<END
 {% extends 'base.html.twig' %}
